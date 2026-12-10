@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">DiLink Auto</string>
+    <string name="app_name">DiLinkedOff</string>
 
     <!-- Апавяшчэнні -->
-    <string name="notification_channel_name">Служба DiLink Auto</string>
-    <string name="notification_channel_description">Падтрымлівае працу DiLink Auto для падключэння да аўтамабіля</string>
-    <string name="notification_title">DiLink Auto</string>
+    <string name="notification_channel_name">Служба DiLinkedOff</string>
+    <string name="notification_channel_description">Падтрымлівае працу DiLinkedOff для падключэння да аўтамабіля</string>
+    <string name="notification_title">DiLinkedOff</string>
     <string name="notification_connected">Падключана да аўтамабіля</string>
     <string name="notification_waiting">Чаканне падключэння аўтамабіля…</string>
     <string name="notification_streaming">Трансляцыя на дысплей аўтамабіля</string>
-    <string name="accessibility_description">DiLink Auto выкарыстоўвае спецыяльныя магчымасці для перадачы дотыкаў з дысплея аўтамабіля на тэлефон.</string>
+    <string name="accessibility_description">DiLinkedOff выкарыстоўвае спецыяльныя магчымасці для перадачы дотыкаў з дысплея аўтамабіля на тэлефон.</string>
 
     <!-- Галоўны экран -->
-    <string name="main_title">DiLink Auto</string>
+    <string name="main_title">DiLinkedOff</string>
     <string name="main_subtitle">Кліент тэлефона</string>
     <string name="how_to_connect_title">Як падключыцца</string>
     <string name="how_to_step_1">1.  Уключыце кропку доступу WiFi на тэлефоне</string>
@@ -57,7 +57,7 @@
     <string name="perm_shizuku">Shizuku</string>
     <string name="perm_shizuku_desc">Усталюйце Shizuku для падлучэння без ADB. Запусціце Shizuku адзін раз праз ADB, затым дайце дазвол тут.</string>
     <string name="perm_shizuku_needs_permission">Shizuku — Патрабуецца дазвол</string>
-    <string name="perm_shizuku_permission_desc">Shizuku запушчаны. Націсніце, каб даць дазвол DiLink-Auto.</string>
+    <string name="perm_shizuku_permission_desc">Shizuku запушчаны. Націсніце, каб даць дазвол DiLinkedOff.</string>
     <string name="perm_shizuku_available">Shizuku — Падключана</string>
     <string name="perm_shizuku_granted">Shizuku актыўны. Тэлефон можа разгарнуць сервер віртуальнага дысплея без USB ADB.</string>
 
@@ -65,7 +65,7 @@
 
     <!-- Пра праграму -->
     <string name="about_title">Пра праграму</string>
-    <string name="about_version">DiLink-Auto v%1$s</string>
+    <string name="about_version">DiLinkedOff v%1$s</string>
     <string name="about_tagline">Адкрытая альтэрнатыва Android Auto</string>
     <string name="about_libs_heading">Бібліятэкі з адкрытым зыходным кодам:</string>
     <string name="about_lib_dadb">dadb — Apache 2.0</string>
@@ -74,7 +74,7 @@
     <string name="about_lib_scrcpy">scrcpy (канцэпцыі FakeContext/SurfaceScaler) — Apache 2.0</string>
 
     <!-- Анбордынг -->
-    <string name="onboarding_welcome_title">Вітаем у DiLink-Auto</string>
+    <string name="onboarding_welcome_title">Вітаем у DiLinkedOff</string>
     <string name="onboarding_welcome_desc">Выкарыстоўвайце праграмы тэлефона на ўбудаваным экране аўтамабіля. Наладзім некалькі дазволаў, каб усё працавала.</string>
     <string name="onboarding_files_title">Доступ да ўсіх файлаў</string>
     <string name="onboarding_files_desc">Разгортвае сервер віртуальнага дысплея ў сховішчы тэлефона. Без гэтага аўтамабіль не зможа запусціць адлюстраванне экрана.</string>
@@ -96,7 +96,7 @@
     <string name="onboarding_grant">Даць дазвол</string>
     <string name="onboarding_skip">Прапусціць</string>
     <string name="onboarding_continue">Працягнуць</string>
-    <string name="onboarding_start">Пачаць карыстацца DiLink-Auto</string>
+    <string name="onboarding_start">Пачаць карыстацца DiLinkedOff</string>
     <string name="onboarding_skip_btn">Пакуль прапусціць</string>
     <string name="onboarding_granted_label">Дазволена</string>
 

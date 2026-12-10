@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">DiLink Auto</string>
+    <string name="app_name">DiLinkedOff</string>
 
     <!-- Сповіщення -->
-    <string name="notification_channel_name">Автомобільна служба DiLink Auto</string>
-    <string name="notification_title">DiLink Auto</string>
+    <string name="notification_channel_name">Автомобільна служба DiLinkedOff</string>
+    <string name="notification_title">DiLinkedOff</string>
     <string name="notification_searching">Пошук телефона…</string>
     <string name="notification_connected">Підключено до телефона</string>
 
@@ -36,7 +36,7 @@
     <string name="dev_mode_desc_on">WiFi ADB (авто підключається до телефону через Wi-Fi — USB-кабель не потрібен)</string>
     <string name="dev_mode_desc_off">USB ADB (авто підключається до телефону через USB-кабель)</string>
     <string name="wifi_adb_setup_title">Налаштування WiFi ADB</string>
-    <string name="wifi_adb_setup_desc">Спочатку налаштуйте бездротовий ADB на телефоні — див. додаток DiLink Auto на телефоні.</string>
+    <string name="wifi_adb_setup_desc">Спочатку налаштуйте бездротовий ADB на телефоні — див. додаток DiLinkedOff на телефоні.</string>
 
     <!-- Manual Connect -->
     <string name="manual_connect_label">Або підключитися вручну за IP</string>
@@ -44,7 +44,7 @@
     <string name="manual_connect_button">Підключити</string>
 
     <!-- Branding -->
-    <string name="branding_title">DiLink Auto</string>
+    <string name="branding_title">DiLinkedOff</string>
     <string name="branding_tagline">Використовуйте застосунки телефона на екрані авто</string>
 
     <!-- Connection Status -->
@@ -56,7 +56,7 @@
     <!-- How to Connect Steps -->
     <string name="how_to_step_1">Увімкніть точку доступу WiFi на телефоні</string>
     <string name="how_to_step_2">Підключіть телефон до USB-порту авто</string>
-    <string name="how_to_step_3">Відкрийте застосунок DiLink Auto на телефоні</string>
+    <string name="how_to_step_3">Відкрийте застосунок DiLinkedOff на телефоні</string>
     <string name="how_to_step_4">Зачекайте автоматичного підключення авто</string>
 
     <!-- Nav Bar -->

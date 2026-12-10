@@ -97,7 +97,7 @@ class CarCommandRouterDispatchTest {
     baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.twitter.android/com.x.android.main.MainActivity }
   * RecentTaskInfo #1: 
     id=2040 userId=0 hasTask=true lastActiveTime=849625054
-    baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.dilinkauto.client/.MainActivity }
+    baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=app.dilinkedoff.client/com.dilinkauto.client.MainActivity }
   * RecentTaskInfo #2: 
     id=2047 userId=0 hasTask=true lastActiveTime=848968398
     baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.xingin.xhs/.index.v2.IndexActivityV2 }
@@ -132,7 +132,7 @@ Display #7 (activities from top to bottom):
         r.recentsDump = """
   * RecentTaskInfo #0: 
     id=2040 userId=0 hasTask=true lastActiveTime=849625054
-    baseIntent=Intent { cmp=com.dilinkauto.client/.MainActivity }
+    baseIntent=Intent { cmp=app.dilinkedoff.client/com.dilinkauto.client.MainActivity }
   * RecentTaskInfo #1: 
     id=3000 userId=0 hasTask=true lastActiveTime=849625000
     baseIntent=Intent { cmp=com.google.android.apps.nexuslauncher/.NexusLauncherActivity }
@@ -389,7 +389,7 @@ Display #7 (activities from top to bottom):
     baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.autonavi.minimap/com.autonavi.map.activity.SplashActivity }
   * RecentTaskInfo #1: 
     id=2040 userId=0 hasTask=true lastActiveTime=849625054
-    baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.dilinkauto.client/.MainActivity }
+    baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=app.dilinkedoff.client/com.dilinkauto.client.MainActivity }
 """
 
     @Test
@@ -430,7 +430,7 @@ Display #7 (activities from top to bottom):
         r.recentsDump = """
   * RecentTaskInfo #0: 
     id=2040 userId=0 hasTask=true lastActiveTime=849625054
-    baseIntent=Intent { cmp=com.dilinkauto.client/.MainActivity }
+    baseIntent=Intent { cmp=app.dilinkedoff.client/com.dilinkauto.client.MainActivity }
   * RecentTaskInfo #1: 
     id=3000 userId=0 hasTask=true lastActiveTime=849625000
     baseIntent=Intent { cmp=com.meizu.flyme.launcher/com.android.launcher3.uioverrides.QuickstepLauncher }
@@ -543,7 +543,7 @@ Display #0 (activities from top to bottom):
         val r = Rig()
         r.activitiesDump = """
 Display #0 (activities from top to bottom):
-  * Task{a11 #0 type=standard A=10216:com.dilinkauto.client}
+  * Task{a11 #0 type=standard A=10216:app.dilinkedoff.client}
 Display #7 (activities from top to bottom):
   * Task{a11 #2048 type=standard A=10216:com.twitter.android U=0 visible=true visibleRequested=true mode=fullscreen translucent=false sz=1}
     * ActivityRecord{751a1f5 u0 com.twitter.android/com.x.android.main.MainActivity t2048}
@@ -573,7 +573,7 @@ Display #7 (activities from top to bottom):
         r.activitiesDumpDelayMs = 10
         r.activitiesDump = """
 Display #0 (activities from top to bottom):
-  * Task{a11 #0 type=standard A=10216:com.dilinkauto.client}
+  * Task{a11 #0 type=standard A=10216:app.dilinkedoff.client}
 Display #7 (activities from top to bottom):
   * Task{a11 #2048 type=standard A=10216:com.twitter.android U=0 visible=true}
     * ActivityRecord{751a1f5 u0 com.twitter.android/com.x.android.main.MainActivity t2048}

@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">DiLink Auto</string>
+    <string name="app_name">DiLinkedOff</string>
 
     <!-- Notifications -->
-    <string name="notification_channel_name">DiLink Auto Car Service</string>
-    <string name="notification_title">DiLink Auto</string>
+    <string name="notification_channel_name">DiLinkedOff Car Service</string>
+    <string name="notification_title">DiLinkedOff</string>
     <string name="notification_searching">Searching for phone…</string>
     <string name="notification_connected">Connected to phone</string>
 
@@ -36,7 +36,7 @@
     <string name="dev_mode_desc_on">WiFi ADB (car connects to phone over WiFi — no USB cable needed)</string>
     <string name="dev_mode_desc_off">USB ADB (car connects to phone via USB cable)</string>
     <string name="wifi_adb_setup_title">WiFi ADB Setup</string>
-    <string name="wifi_adb_setup_desc">Set up wireless ADB on your phone first — see the DiLink Auto phone app.</string>
+    <string name="wifi_adb_setup_desc">Set up wireless ADB on your phone first — see the DiLinkedOff phone app.</string>
 
     <!-- Audio mirroring (issue #72, Refs #13) -->
     <string name="audio_mirror_title">Audio mirroring</string>
@@ -92,7 +92,7 @@
     <string name="manual_connect_button">Connect</string>
 
     <!-- Branding -->
-    <string name="branding_title">DiLink Auto</string>
+    <string name="branding_title">DiLinkedOff</string>
     <string name="branding_tagline">Use your phone apps on your car\'s screen</string>
 
     <!-- Connection Status -->
@@ -108,7 +108,7 @@
     <!-- How to Connect Steps -->
     <string name="how_to_step_1">Enable your phone\'s WiFi hotspot</string>
     <string name="how_to_step_2">Plug your phone into the car\'s USB port</string>
-    <string name="how_to_step_3">Open the DiLink Auto app on your phone</string>
+    <string name="how_to_step_3">Open the DiLinkedOff app on your phone</string>
     <string name="how_to_step_4">Wait for the car to connect automatically</string>
 
     <!-- Nav Bar -->
@@ -178,7 +178,7 @@
     <string name="unpin_from_top">Unpin from top</string>
     <string name="app_manage_hint">Long-press an app to pin, uninstall, or see info</string>
     <string name="searching_for_phone">Searching for phone</string>
-    <string name="phone_hint">Make sure DiLink Auto is running on your phone\nand both devices are on the same network</string>
+    <string name="phone_hint">Make sure DiLinkedOff is running on your phone\nand both devices are on the same network</string>
     <string name="connecting">Connecting</string>
     <string name="connected_waiting_for_data">Connected - waiting for data</string>
     <string name="home_allowlist_empty">No apps allowed. Open the phone app and select apps in Settings &gt; Car app allowlist.</string>

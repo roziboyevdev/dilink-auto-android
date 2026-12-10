@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  DiLinkedOff launcher foreground: a car head-unit screen with a phone linked to it.
+  Drawn on a 108x108 adaptive-icon canvas and scaled 0.75 around the centre so every
+  shape stays inside the 66dp safe zone (circle masks included).
+  Source of truth: assets/brand/dilinkedoff-logo.svg
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.75"
+        android:scaleY="0.75">
+        <!-- car screen stand -->
+        <path
+            android:fillColor="#FFAAAAAA"
+            android:pathData="M56,66h6v6h-6z" />
+        <path
+            android:fillColor="#FFAAAAAA"
+            android:pathData="M50,72h18a2,2 0,0 1,2 2v0a2,2 0,0 1,-2 2h-18a2,2 0,0 1,-2 -2v0a2,2 0,0 1,2 -2z" />
+        <!-- car screen -->
+        <path
+            android:fillColor="#FF253042"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="3.5"
+            android:pathData="M38,30h44a5,5 0,0 1,5 5v26a5,5 0,0 1,-5 5h-44a5,5 0,0 1,-5 -5v-26a5,5 0,0 1,5 -5z" />
+        <!-- app tiles: navigation / music / communication -->
+        <path
+            android:fillColor="#FF4CAF50"
+            android:pathData="M50,38h7a2,2 0,0 1,2 2v7a2,2 0,0 1,-2 2h-7a2,2 0,0 1,-2 -2v-7a2,2 0,0 1,2 -2z" />
+        <path
+            android:fillColor="#FFE91E63"
+            android:pathData="M63,38h7a2,2 0,0 1,2 2v7a2,2 0,0 1,-2 2h-7a2,2 0,0 1,-2 -2v-7a2,2 0,0 1,2 -2z" />
+        <path
+            android:fillColor="#FF2196F3"
+            android:pathData="M76,38h4a2,2 0,0 1,2 2v7a2,2 0,0 1,-2 2h-4a2,2 0,0 1,-2 -2v-7a2,2 0,0 1,2 -2z" />
+        <path
+            android:fillColor="#66FFFFFF"
+            android:pathData="M50,53h30a1.5,1.5 0,0 1,1.5 1.5v0a1.5,1.5 0,0 1,-1.5 1.5h-30a1.5,1.5 0,0 1,-1.5 -1.5v0a1.5,1.5 0,0 1,1.5 -1.5z" />
+        <!-- phone (overlaps the screen's lower-left corner) -->
+        <path
+            android:fillColor="#FF0A0E14"
+            android:pathData="M24,44h18a6,6 0,0 1,6 6v26a6,6 0,0 1,-6 6h-18a6,6 0,0 1,-6 -6v-26a6,6 0,0 1,6 -6z" />
+        <path
+            android:fillColor="#FF4CAF50"
+            android:pathData="M25,47h16a4,4 0,0 1,4 4v24a4,4 0,0 1,-4 4h-16a4,4 0,0 1,-4 -4v-24a4,4 0,0 1,4 -4z" />
+        <path
+            android:fillColor="#FF1E2430"
+            android:pathData="M25,51h16v20h-16z" />
+        <!-- mirrored tiles on the phone screen -->
+        <path
+            android:fillColor="#FF4CAF50"
+            android:pathData="M27,54h5v5h-5z" />
+        <path
+            android:fillColor="#FFE91E63"
+            android:pathData="M34,54h5v5h-5z" />
+        <path
+            android:fillColor="#FF2196F3"
+            android:pathData="M27,61h5v5h-5z" />
+        <path
+            android:fillColor="#66FFFFFF"
+            android:pathData="M34,61h5v5h-5z" />
+        <!-- home pill -->
+        <path
+            android:fillColor="#FF0A0E14"
+            android:pathData="M30,74h6a1,1 0,0 1,1 1v0a1,1 0,0 1,-1 1h-6a1,1 0,0 1,-1 -1v0a1,1 0,0 1,1 -1z" />
+    </group>
+</vector>

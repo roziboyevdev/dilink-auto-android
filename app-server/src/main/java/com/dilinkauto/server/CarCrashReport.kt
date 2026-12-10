@@ -23,7 +23,7 @@ internal object CarCrashReport {
         throwable.printStackTrace(PrintWriter(sw))
 
         return buildString {
-            appendLine("=== DiLink Auto Car Crash Report $ts ===")
+            appendLine("=== DiLinkedOff Car Crash Report $ts ===")
             appendLine("thread=${thread.name}")
             appendLine()
             append(sw.toString())

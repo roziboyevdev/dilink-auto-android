@@ -8,7 +8,7 @@ android {
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.dilinkauto.server"
+        applicationId = "app.dilinkedoff.server"
         minSdk = 26
         targetSdk = 34
         // 版本号由根 build.gradle.kts 单点算出，与 app-client 同源。

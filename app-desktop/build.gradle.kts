@@ -31,7 +31,13 @@ compose.desktop {
     application {
         mainClass = "com.dilinkauto.desktop.DesktopMainKt"
         nativeDistributions {
-            targetFormats(TargetFormat.AppImage)
+            // Compose rejects AppImage on macOS at configuration time, which breaks
+            // every Gradle build on a Mac (even :app-client builds). Use Dmg there.
+            if (System.getProperty("os.name").lowercase().contains("mac")) {
+                targetFormats(TargetFormat.Dmg)
+            } else {
+                targetFormats(TargetFormat.AppImage)
+            }
             packageName = "DiLinkAuto"
             packageVersion = "1.0.0"
             description = "DiLink Auto 桌面接收端"

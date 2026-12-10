@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">DiLink Auto</string>
+    <string name="app_name">DiLinkedOff</string>
 
     <!-- Notifications -->
-    <string name="notification_channel_name">Service Voiture DiLink Auto</string>
-    <string name="notification_title">DiLink Auto</string>
+    <string name="notification_channel_name">Service Voiture DiLinkedOff</string>
+    <string name="notification_title">DiLinkedOff</string>
     <string name="notification_searching">Recherche du téléphone…</string>
     <string name="notification_connected">Connecté au téléphone</string>
 
@@ -36,7 +36,7 @@
     <string name="dev_mode_desc_on">WiFi ADB (la voiture se connecte au téléphone via WiFi — aucun câble USB nécessaire)</string>
     <string name="dev_mode_desc_off">USB ADB (la voiture se connecte au téléphone via câble USB)</string>
     <string name="wifi_adb_setup_title">Configuration WiFi ADB</string>
-    <string name="wifi_adb_setup_desc">Configurez d\'abord l\'ADB sans fil sur votre téléphone — voir l\'application DiLink Auto sur le téléphone.</string>
+    <string name="wifi_adb_setup_desc">Configurez d\'abord l\'ADB sans fil sur votre téléphone — voir l\'application DiLinkedOff sur le téléphone.</string>
 
     <!-- Manual Connect -->
     <string name="manual_connect_label">Ou connectez-vous manuellement par IP</string>
@@ -44,7 +44,7 @@
     <string name="manual_connect_button">Connecter</string>
 
     <!-- Branding -->
-    <string name="branding_title">DiLink Auto</string>
+    <string name="branding_title">DiLinkedOff</string>
     <string name="branding_tagline">Utilisez les applis de votre téléphone sur l\'écran de la voiture</string>
 
     <!-- Connection Status -->
@@ -56,7 +56,7 @@
     <!-- How to Connect Steps -->
     <string name="how_to_step_1">Activez le point d\'accès WiFi de votre téléphone</string>
     <string name="how_to_step_2">Branchez votre téléphone au port USB de la voiture</string>
-    <string name="how_to_step_3">Ouvrez l\'appli DiLink Auto sur votre téléphone</string>
+    <string name="how_to_step_3">Ouvrez l\'appli DiLinkedOff sur votre téléphone</string>
     <string name="how_to_step_4">Attendez que la voiture se connecte automatiquement</string>
 
     <!-- Nav Bar -->

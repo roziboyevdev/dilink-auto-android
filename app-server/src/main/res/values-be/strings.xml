@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">DiLink Auto</string>
+    <string name="app_name">DiLinkedOff</string>
 
     <!-- Апавяшчэнні -->
-    <string name="notification_channel_name">Аўтамабільная служба DiLink Auto</string>
-    <string name="notification_title">DiLink Auto</string>
+    <string name="notification_channel_name">Аўтамабільная служба DiLinkedOff</string>
+    <string name="notification_title">DiLinkedOff</string>
     <string name="notification_searching">Пошук тэлефона…</string>
     <string name="notification_connected">Падключана да тэлефона</string>
 
@@ -36,7 +36,7 @@
     <string name="dev_mode_desc_on">WiFi ADB (аўто падключаецца да тэлефона праз Wi-Fi — USB-кабель не патрэбны)</string>
     <string name="dev_mode_desc_off">USB ADB (аўто падключаецца да тэлефона праз USB-кабель)</string>
     <string name="wifi_adb_setup_title">Налада WiFi ADB</string>
-    <string name="wifi_adb_setup_desc">Спачатку наладзьце бесправадны ADB на тэлефоне — гл. прыкладанне DiLink Auto на тэлефоне.</string>
+    <string name="wifi_adb_setup_desc">Спачатку наладзьце бесправадны ADB на тэлефоне — гл. прыкладанне DiLinkedOff на тэлефоне.</string>
 
     <!-- Manual Connect -->
     <string name="manual_connect_label">Або падключыцца ўручную па IP</string>
@@ -44,7 +44,7 @@
     <string name="manual_connect_button">Падключыць</string>
 
     <!-- Branding -->
-    <string name="branding_title">DiLink Auto</string>
+    <string name="branding_title">DiLinkedOff</string>
     <string name="branding_tagline">Выкарыстоўвайце праграмы тэлефона на экране аўто</string>
 
     <!-- Connection Status -->
@@ -56,7 +56,7 @@
     <!-- How to Connect Steps -->
     <string name="how_to_step_1">Уключыце кропку доступу WiFi на тэлефоне</string>
     <string name="how_to_step_2">Падключыце тэлефон да USB-порта аўто</string>
-    <string name="how_to_step_3">Адкрыйце праграму DiLink Auto на тэлефоне</string>
+    <string name="how_to_step_3">Адкрыйце праграму DiLinkedOff на тэлефоне</string>
     <string name="how_to_step_4">Чакайце аўтаматычнага падключэння аўто</string>
 
     <!-- Nav Bar -->
