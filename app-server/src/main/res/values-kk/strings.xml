@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">DiLink Auto</string>
+    <string name="app_name">DiLinkedOff</string>
 
     <!-- Хабарландырулар -->
-    <string name="notification_channel_name">DiLink Auto автокөлік қызметі</string>
-    <string name="notification_title">DiLink Auto</string>
+    <string name="notification_channel_name">DiLinkedOff автокөлік қызметі</string>
+    <string name="notification_title">DiLinkedOff</string>
     <string name="notification_searching">Телефон ізделуде…</string>
     <string name="notification_connected">Телефонға қосылды</string>
 
@@ -36,7 +36,7 @@
     <string name="dev_mode_desc_on">WiFi ADB (автокөлік телефонға Wi-Fi арқылы қосылады — USB кабелі қажет емес)</string>
     <string name="dev_mode_desc_off">USB ADB (автокөлік телефонға USB кабелі арқылы қосылады)</string>
     <string name="wifi_adb_setup_title">WiFi ADB баптау</string>
-    <string name="wifi_adb_setup_desc">Алдымен телефонда сымсыз ADB-ні баптаңыз — telefon-дағы DiLink Auto қолданбасын қараңыз.</string>
+    <string name="wifi_adb_setup_desc">Алдымен телефонда сымсыз ADB-ні баптаңыз — telefon-дағы DiLinkedOff қолданбасын қараңыз.</string>
 
     <!-- Manual Connect -->
     <string name="manual_connect_label">Немесе IP арқылы қолмен қосылыңыз</string>
@@ -44,7 +44,7 @@
     <string name="manual_connect_button">Қосу</string>
 
     <!-- Branding -->
-    <string name="branding_title">DiLink Auto</string>
+    <string name="branding_title">DiLinkedOff</string>
     <string name="branding_tagline">Телефон қолданбаларын автокөлік экранында пайдаланыңыз</string>
 
     <!-- Connection Status -->
@@ -56,7 +56,7 @@
     <!-- How to Connect Steps -->
     <string name="how_to_step_1">Телефондағы WiFi хотспотты қосыңыз</string>
     <string name="how_to_step_2">Телефонды автокөліктің USB портына жалғаңыз</string>
-    <string name="how_to_step_3">Телефондағы DiLink Auto қолданбасын ашыңыз</string>
+    <string name="how_to_step_3">Телефондағы DiLinkedOff қолданбасын ашыңыз</string>
     <string name="how_to_step_4">Автокөліктің автоматты түрде қосылуын күтіңіз</string>
 
     <!-- Nav Bar -->

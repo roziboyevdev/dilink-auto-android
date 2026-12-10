@@ -17,7 +17,7 @@ class CarCrashReportTest {
     @Test
     fun `build starts with header and US timestamp`() {
         val r = CarCrashReport.build(Thread("worker"), IllegalStateException("boom"))
-        assertTrue(r.startsWith("=== DiLink Auto Car Crash Report "))
+        assertTrue(r.startsWith("=== DiLinkedOff Car Crash Report "))
         assertTrue(
             "US 时间戳格式须保持",
             Regex("""\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}\.\d{3} ===""").containsMatchIn(r)
@@ -63,7 +63,7 @@ class CarCrashReportTest {
     @Test
     fun `build body is deterministic apart from the timestamp line`() {
         fun once() = CarCrashReport.build(Thread("t"), IllegalStateException("boom"))
-            .lines().filterNot { it.startsWith("=== DiLink Auto Car Crash Report ") }
+            .lines().filterNot { it.startsWith("=== DiLinkedOff Car Crash Report ") }
             .joinToString("\n")
         // 除了时间戳头之外，堆栈行号可能因调用点略有差异；比对两段主体是否稳定
         assertEquals(once(), once())

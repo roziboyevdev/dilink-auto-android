@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">DiLink Auto</string>
+    <string name="app_name">DiLinkedOff</string>
 
     <!-- Bildirishnomalar -->
-    <string name="notification_channel_name">DiLink Auto xizmati</string>
-    <string name="notification_channel_description">Avtomobilga ulanish uchun DiLink Auto ishlashini ta\'minlaydi</string>
-    <string name="notification_title">DiLink Auto</string>
+    <string name="notification_channel_name">DiLinkedOff xizmati</string>
+    <string name="notification_channel_description">Avtomobilga ulanish uchun DiLinkedOff ishlashini ta\'minlaydi</string>
+    <string name="notification_title">DiLinkedOff</string>
     <string name="notification_connected">Avtomobilga ulandi</string>
     <string name="notification_waiting">Avtomobil ulanishi kutilmoqda…</string>
     <string name="notification_streaming">Avtomobil displeyiga uzatilmoqda</string>
-    <string name="accessibility_description">DiLink Auto avtomobil displeyidagi tegishlarni telefonga uzatish uchun maxsus imkoniyatlardan foydalanadi.</string>
+    <string name="accessibility_description">DiLinkedOff avtomobil displeyidagi tegishlarni telefonga uzatish uchun maxsus imkoniyatlardan foydalanadi.</string>
 
     <!-- Asosiy ekran -->
-    <string name="main_title">DiLink Auto</string>
+    <string name="main_title">DiLinkedOff</string>
     <string name="main_subtitle">Telefon mijozi</string>
     <string name="how_to_connect_title">Qanday ulanish kerak</string>
     <string name="how_to_step_1">1.  Telefoningizda WiFi ulanish nuqtasini yoqing</string>
@@ -57,7 +57,7 @@
     <string name="perm_shizuku">Shizuku</string>
     <string name="perm_shizuku_desc">ADB-siz ulanish uchun Shizuku-ni o\'rnating. Shizuku-ni ADB orqali bir marta ishga tushiring, keyin ruxsatni shu yerda bering.</string>
     <string name="perm_shizuku_needs_permission">Shizuku — Ruxsat kerak</string>
-    <string name="perm_shizuku_permission_desc">Shizuku ishlamoqda. DiLink-Auto-ga ruxsat berish uchun bosing.</string>
+    <string name="perm_shizuku_permission_desc">Shizuku ishlamoqda. DiLinkedOff-ga ruxsat berish uchun bosing.</string>
     <string name="perm_shizuku_available">Shizuku — Ulangan</string>
     <string name="perm_shizuku_granted">Shizuku faol. Telefon virtual displey serverini USB ADB-siz ishga tushirishi mumkin.</string>
 
@@ -65,7 +65,7 @@
 
     <!-- Ilova haqida -->
     <string name="about_title">Ilova haqida</string>
-    <string name="about_version">DiLink-Auto v%1$s</string>
+    <string name="about_version">DiLinkedOff v%1$s</string>
     <string name="about_tagline">Android Auto uchun ochiq kodli muqobil</string>
     <string name="about_libs_heading">Ochiq kodli kutubxonalar:</string>
     <string name="about_lib_dadb">dadb — Apache 2.0</string>
@@ -74,7 +74,7 @@
     <string name="about_lib_scrcpy">scrcpy (FakeContext/SurfaceScaler konsepsiyalari) — Apache 2.0</string>
 
     <!-- Boshlang'ich sozlash -->
-    <string name="onboarding_welcome_title">DiLink-Auto ga xush kelibsiz</string>
+    <string name="onboarding_welcome_title">DiLinkedOff ga xush kelibsiz</string>
     <string name="onboarding_welcome_desc">Telefon ilovalaridan avtomobilning ichki ekranida foydalaning. Hammasi ishlashi uchun bir nechta ruxsatni sozlaymiz.</string>
     <string name="onboarding_files_title">Barcha fayllarga kirish</string>
     <string name="onboarding_files_desc">Virtual displey serverini telefon xotirasiga joylashtiradi. Busiz avtomobil ekran aks ettirishni boshlay olmaydi.</string>
@@ -96,7 +96,7 @@
     <string name="onboarding_grant">Ruxsat berish</string>
     <string name="onboarding_skip">O\'tkazib yuborish</string>
     <string name="onboarding_continue">Davom etish</string>
-    <string name="onboarding_start">DiLink-Auto dan foydalanishni boshlash</string>
+    <string name="onboarding_start">DiLinkedOff dan foydalanishni boshlash</string>
     <string name="onboarding_skip_btn">Hozircha o\'tkazib yuborish</string>
     <string name="onboarding_granted_label">Berilgan</string>
 

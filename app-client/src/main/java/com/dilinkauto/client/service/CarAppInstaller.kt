@@ -45,7 +45,7 @@ class CarAppInstaller(
      */
     override fun readInstalledVersion(dadb: Dadb): String {
         val output = dadb.shell(
-            "dumpsys package com.dilinkauto.server 2>/dev/null | grep versionName"
+            "dumpsys package ${com.dilinkauto.protocol.AppTargets.CAR_PACKAGE} 2>/dev/null | grep versionName"
         ).allOutput
         return parseInstalledVersion(output)
     }

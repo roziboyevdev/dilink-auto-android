@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">DiLink Auto</string>
+    <string name="app_name">DiLinkedOff</string>
 
     <!-- Notifications -->
-    <string name="notification_channel_name">DiLink Auto Service</string>
-    <string name="notification_channel_description">Mantém o DiLink Auto rodando para conexão com o carro</string>
-    <string name="notification_title">DiLink Auto</string>
+    <string name="notification_channel_name">DiLinkedOff Service</string>
+    <string name="notification_channel_description">Mantém o DiLinkedOff rodando para conexão com o carro</string>
+    <string name="notification_title">DiLinkedOff</string>
     <string name="notification_connected">Conectado ao carro</string>
     <string name="notification_waiting">Aguardando conexão do carro…</string>
     <string name="notification_streaming">Transmitindo para o carro</string>
-    <string name="accessibility_description">O DiLink Auto usa acessibilidade para encaminhar eventos de toque do carro para seu telefone.</string>
+    <string name="accessibility_description">O DiLinkedOff usa acessibilidade para encaminhar eventos de toque do carro para seu telefone.</string>
 
     <!-- Main Screen -->
-    <string name="main_title">DiLink Auto</string>
+    <string name="main_title">DiLinkedOff</string>
     <string name="main_subtitle">Cliente do Telefone</string>
     <string name="how_to_connect_title">Como Conectar</string>
     <string name="how_to_step_1">1.  Ative o hotspot WiFi do seu telefone</string>
@@ -55,7 +55,7 @@
     <string name="perm_shizuku">Shizuku</string>
     <string name="perm_shizuku_desc">Instale o Shizuku para conexão sem ADB. Inicie o Shizuku uma vez via ADB e conceda a permissão aqui.</string>
     <string name="perm_shizuku_needs_permission">Shizuku — Precisa de Permissão</string>
-    <string name="perm_shizuku_permission_desc">O Shizuku está em execução. Toque para conceder permissão ao DiLink-Auto.</string>
+    <string name="perm_shizuku_permission_desc">O Shizuku está em execução. Toque para conceder permissão ao DiLinkedOff.</string>
     <string name="perm_shizuku_available">Shizuku — Conectado</string>
     <string name="perm_shizuku_granted">Shizuku ativo. O telefone pode implantar o servidor de exibição virtual sem USB ADB.</string>
 
@@ -63,7 +63,7 @@
 
     <!-- About -->
     <string name="about_title">Sobre</string>
-    <string name="about_version">DiLink-Auto v%1$s</string>
+    <string name="about_version">DiLinkedOff v%1$s</string>
     <string name="about_tagline">Alternativa open-source ao Android Auto</string>
     <string name="about_libs_heading">Bibliotecas Open Source:</string>
     <string name="about_lib_dadb">dadb — Apache 2.0</string>
@@ -72,7 +72,7 @@
     <string name="about_lib_scrcpy">scrcpy (conceitos FakeContext/SurfaceScaler) — Apache 2.0</string>
 
     <!-- Onboarding -->
-    <string name="onboarding_welcome_title">Bem-vindo ao DiLink-Auto</string>
+    <string name="onboarding_welcome_title">Bem-vindo ao DiLinkedOff</string>
     <string name="onboarding_welcome_desc">Use os apps do seu telefone na tela do carro. Vamos configurar algumas permissões para tudo funcionar.</string>
     <string name="onboarding_files_title">Acesso a Todos os Arquivos</string>
     <string name="onboarding_files_desc">Implanta o servidor de display virtual no armazenamento do telefone. Sem isso, o carro não pode iniciar o espelhamento.</string>
@@ -94,7 +94,7 @@
     <string name="onboarding_grant">Conceder</string>
     <string name="onboarding_skip">Pular</string>
     <string name="onboarding_continue">Continuar</string>
-    <string name="onboarding_start">Começar a Usar o DiLink-Auto</string>
+    <string name="onboarding_start">Começar a Usar o DiLinkedOff</string>
     <string name="onboarding_skip_btn">Pular por enquanto</string>
     <string name="onboarding_granted_label">Concedido</string>
 

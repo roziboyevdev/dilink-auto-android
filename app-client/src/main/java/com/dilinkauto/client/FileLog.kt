@@ -52,7 +52,7 @@ object FileLog {
         try {
             logDir.mkdirs()
             writer = FileWriter(logFile, true) // append on process start
-            writer?.write("=== DiLink Auto Client log started ${SimpleDateFormat("yyyy-MM-dd HH:mm:ss", Locale.US).format(Date())} ===\n")
+            writer?.write("=== DiLinkedOff Client log started ${SimpleDateFormat("yyyy-MM-dd HH:mm:ss", Locale.US).format(Date())} ===\n")
             writer?.flush()
         } catch (e: Exception) {
             Log.e("FileLog", "Failed to open log file: ${e.message}")
@@ -114,7 +114,7 @@ object FileLog {
         archiver.rotate(logFile)
         try {
             writer = FileWriter(logFile, false)
-            writer?.write("=== DiLink Auto Client log started ${SimpleDateFormat("yyyy-MM-dd HH:mm:ss", Locale.US).format(Date())} ===\n")
+            writer?.write("=== DiLinkedOff Client log started ${SimpleDateFormat("yyyy-MM-dd HH:mm:ss", Locale.US).format(Date())} ===\n")
             writer?.flush()
         } catch (e: Exception) {
             Log.e("FileLog", "Failed to reopen log file after rotate: ${e.message}")
